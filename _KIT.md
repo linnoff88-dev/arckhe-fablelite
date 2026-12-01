@@ -18,7 +18,7 @@
 ## 0. Regras de OURO (nêo negociáveis)
 
 1. **Caminhos relativos, NUNCA absolutos.** O site é servido em sub-path:
-   `https://linnoff88-dev.github.io/ Profundidade por página:
+   `https://linnoff88-dev.github.io/arckhe-fablelite/ Profundidade por página:
    - **Landing** (`/index.html`): assets = `assets/...`, links = `curso/trilhaX/...`.
    - **Index de trilha** (`/curso/trilhaX/index.html`): assets = `../../assets/...`,
      landing = `../../index.html`, irmês = `../trilhaY/index.html`, módulos = `modulo-X-Y.html`.
@@ -131,12 +131,12 @@
 
     /* Remove gradientes + cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #AA85B1; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,0.22); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #AA85B1; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
@@ -321,8 +321,8 @@
   botões "Ver Completo"/"Marcar como lido"/CTA, hover dos cards, medidores `text-COR-400`,
   `border-COR-500/30`, `bg-COR-500/20`, TOC hover, breadcrumb hover, botêo ativo no nav.
 - **Bloco light-mode do `<style>`:** troque o bloco de acento (`text-COR-400`, `bg-COR-500/20`...) pela tabela acima.
-- **SVGs:** primária = cor da trilha (tabela), secundária = **ciano `#38bdf8`** SEMPRE.
-- **Ciano `#38bdf8` é constante** (agentes / ramo paralelo / fluxo de volta) — nêo troca.
+- **SVGs:** primária = cor da trilha (tabela), secundária = **ciano `#697B93`** SEMPRE.
+- **Ciano `#697B93` é constante** (agentes / ramo paralelo / fluxo de volta) — nêo troca.
 
 **Cor fixa em qualquer trilha:** primary/yellow `#FACC15` (logo/dicas), sky `text-sky-400` (ARCKHÉ AI), red `text-red-400` (nêo-fazer).
 
