@@ -7,7 +7,7 @@ começo de cada sessêo. Três formas, da mais automática à mais simples.
 
 1. Torne o script executável:
    ```bash
-   chmod +x ~/projetos/fablelite/hooks/inject-playbook.sh
+   chmod +x ~/projetos/arckhe-fablelite/hooks/inject-playbook.sh
    ```
 2. Adicione ao `~/.claude/settings.json` (ou `.claude/settings.json` do projeto):
    ```json
@@ -17,7 +17,7 @@ começo de cada sessêo. Três formas, da mais automática à mais simples.
          {
            "matcher": "startup",
            "hooks": [
-             { "type": "command", "command": "bash ~/projetos/fablelite/hooks/inject-playbook.sh" }
+             { "type": "command", "command": "bash ~/projetos/arckhe-fablelite/hooks/inject-playbook.sh" }
            ]
          }
        ]

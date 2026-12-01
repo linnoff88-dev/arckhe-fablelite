@@ -8,7 +8,7 @@
 
 set -euo pipefail
 
-PLAYBOOK="${FABLE_PLAYBOOK:-$HOME/projetos/fablelite/playbook/fable-mindset-playbook.md}"
+PLAYBOOK="${FABLE_PLAYBOOK:-$HOME/projetos/arckhe-fablelite/playbook/fable-mindset-playbook.md}"
 
 if [ ! -f "$PLAYBOOK" ]; then
   printf '{"continue":true}\n'
