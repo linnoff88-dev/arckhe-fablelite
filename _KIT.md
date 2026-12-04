@@ -196,7 +196,7 @@
           <span class="text-2xl">✨</span><span class="font-bold text-lg hidden sm:inline">Fable Lite</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">Arckhé</a>
       </div>
       <div class="flex items-center space-x-1 sm:space-x-2">
         <!-- 3 botões de trilha. O DA PÁGINA ATUAL fica ativo: text-COR-400 bg-COR-500/10. Os outros: text-neutral-400 hover:text-COR-400 hover:bg-COR-500/10 transition-colors -->
@@ -243,7 +243,7 @@
 ```html
 <footer class="border-t border-dark-600 py-8">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-    <p>Fable Lite · <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> · 2026</p>
+    <p>Fable Lite · <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">Arckhé</a> · 2026</p>
   </div>
 </footer>
 ```
