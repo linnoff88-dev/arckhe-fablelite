@@ -74,4 +74,4 @@ skill/fable-mindset/    a skill empacotando a técnica
 Método inspirado na ideia de minerar os arquivos JSONL de sessão para imitar o
 "mindset" de um modelo. Dataset aberto de referência:
 [`Glint-Research/Fable-5-traces`](https://huggingface.co/datasets/Glint-Research/Fable-5-traces).
-Feito para o [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fablelite).
+Feito para o [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fablelite/).
